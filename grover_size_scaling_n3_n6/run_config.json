@@ -1,0 +1,38 @@
+{
+  "qubit_counts": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "extra_iterations_after_ideal": 4,
+  "max_bond": 2,
+  "active_wavelengths_nm": {
+    "1": [
+      510.0
+    ],
+    "2": [
+      510.0,
+      552.0
+    ]
+  },
+  "linear_phase_factors": {
+    "1": [
+      0.35
+    ],
+    "2": [
+      0.2,
+      0.35
+    ]
+  },
+  "detector_margin_pixels": 400,
+  "wavelength_bin_width_nm": 18.0,
+  "readout_reducer": "max",
+  "calibration_file": "ALL1_result_bond2_configurable.pt",
+  "z_m": 0.35,
+  "pixel_size_m": 3.6e-06,
+  "grid_size": 2500,
+  "aperture_rate": 6,
+  "grid_size_full": 15000,
+  "raw_optical_fields_saved": false
+}

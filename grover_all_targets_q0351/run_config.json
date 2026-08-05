@@ -1,0 +1,36 @@
+{
+  "num_qubits": 7,
+  "targets": [
+    0,
+    127
+  ],
+  "grover_iterations": 12,
+  "max_bond": 2,
+  "active_wavelengths_nm": {
+    "1": [
+      510.0
+    ],
+    "2": [
+      510.0,
+      552.0
+    ]
+  },
+  "linear_phase_factors": {
+    "1": [
+      0.35
+    ],
+    "2": [
+      0.2,
+      0.35
+    ]
+  },
+  "detector_margin_pixels": 400,
+  "wavelength_bin_width_nm": 18.0,
+  "readout_reducer": "max",
+  "save_field_rois": true,
+  "field_storage_dtype": "float32",
+  "field_roi_stride": 1,
+  "field_storage_mode": "bounding",
+  "hdf5_compression": "gzip",
+  "hdf5_compression_level": 4
+}

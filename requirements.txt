@@ -1,0 +1,9 @@
+# Numerical tensor and physical-optics simulation
+numpy>=1.24
+torch>=2.1
+
+# Grover all-target HDF5 capture and evaluation
+h5py>=3.9
+
+# Figure generation
+matplotlib>=3.7

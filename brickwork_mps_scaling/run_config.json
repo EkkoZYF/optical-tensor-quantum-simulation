@@ -1,0 +1,239 @@
+{
+  "benchmark_version": 1,
+  "configuration_signature": "{\"benchmark_version\":1,\"circuit\":\"Ry-uniform-pi-plus-alternating-left-control-CNOT\",\"digital_only\":false,\"num_qubits\":8,\"potmm\":{\"aperture_rate\":6,\"configured_wavelengths_nm\":[510.0,517.0,522.0,524.0,531.0,538.0,540.0,545.0,552.0,559.0],\"detector_margin_pixels\":400,\"grid_size\":2500,\"grid_size_full\":15000,\"phase_layouts\":{\"1\":[0.2],\"2\":[0.2,0.36],\"4\":[0.12,0.2,0.28,0.36],\"8\":[0.12,0.16,0.2,0.24,0.28,0.32,0.36,0.4]},\"pixel_size_m\":3.6e-06,\"readout_reducer\":\"max\",\"version\":1,\"wavelength_bin_width_nm\":6.0,\"wavelength_layouts_nm\":{\"1\":[510.0],\"2\":[510.0,552.0],\"4\":[510.0,522.0,540.0,552.0],\"8\":[510.0,517.0,524.0,531.0,538.0,545.0,552.0,559.0]},\"z_m\":0.35}}",
+  "num_qubits": 8,
+  "max_depth": 6,
+  "samples": 10,
+  "max_bonds": [
+    2,
+    4,
+    8
+  ],
+  "base_random_seed": 20260803,
+  "circuit": "independent Ry rotations followed by alternating CNOT brickwork",
+  "rotation_distribution": "uniform[-pi, pi)",
+  "digital_only": false,
+  "raw_optical_fields_saved": false,
+  "calibration": "target-independent all-one gain calibration",
+  "ideal_reference_used_for_feedback": false,
+  "discarded_weight_note": "MPS is mixed-canonical around each updated bond before SVD",
+  "potmm": {
+    "version": 1,
+    "wavelength_layouts_nm": {
+      "1": [
+        510.0
+      ],
+      "2": [
+        510.0,
+        552.0
+      ],
+      "4": [
+        510.0,
+        522.0,
+        540.0,
+        552.0
+      ],
+      "8": [
+        510.0,
+        517.0,
+        524.0,
+        531.0,
+        538.0,
+        545.0,
+        552.0,
+        559.0
+      ]
+    },
+    "phase_layouts": {
+      "1": [
+        0.2
+      ],
+      "2": [
+        0.2,
+        0.36
+      ],
+      "4": [
+        0.12,
+        0.2,
+        0.28,
+        0.36
+      ],
+      "8": [
+        0.12,
+        0.16,
+        0.2,
+        0.24,
+        0.28,
+        0.32,
+        0.36,
+        0.4
+      ]
+    },
+    "detector_margin_pixels": 400,
+    "wavelength_bin_width_nm": 6.0,
+    "readout_reducer": "max",
+    "configured_wavelengths_nm": [
+      510.0,
+      517.0,
+      522.0,
+      524.0,
+      531.0,
+      538.0,
+      540.0,
+      545.0,
+      552.0,
+      559.0
+    ],
+    "z_m": 0.35,
+    "pixel_size_m": 3.6e-06,
+    "grid_size": 2500,
+    "aperture_rate": 6,
+    "grid_size_full": 15000
+  },
+  "layout_diagnostics": [
+    {
+      "left_bond": 1,
+      "right_bond": 1,
+      "channel_count": 1,
+      "safe_phase_limit": 0.499999,
+      "minimum_interval_gap_pixels": null,
+      "leftmost_column": 10238.425925925925,
+      "rightmost_column": 10270.833333333334
+    },
+    {
+      "left_bond": 1,
+      "right_bond": 2,
+      "channel_count": 2,
+      "safe_phase_limit": 0.499999,
+      "minimum_interval_gap_pixels": 2158.333333333332,
+      "leftmost_column": 10238.425925925925,
+      "rightmost_column": 12487.499999999998
+    },
+    {
+      "left_bond": 1,
+      "right_bond": 4,
+      "channel_count": 4,
+      "safe_phase_limit": 0.499999,
+      "minimum_interval_gap_pixels": 1050.0,
+      "leftmost_column": 9143.055555555555,
+      "rightmost_column": 12487.499999999998
+    },
+    {
+      "left_bond": 1,
+      "right_bond": 8,
+      "channel_count": 8,
+      "safe_phase_limit": 0.499999,
+      "minimum_interval_gap_pixels": 489.351851851854,
+      "leftmost_column": 9143.055555555555,
+      "rightmost_column": 13041.666666666666
+    },
+    {
+      "left_bond": 2,
+      "right_bond": 1,
+      "channel_count": 2,
+      "safe_phase_limit": 0.47627329192546575,
+      "minimum_interval_gap_pixels": 194.44444444444343,
+      "leftmost_column": 10238.425925925925,
+      "rightmost_column": 10497.685185185186
+    },
+    {
+      "left_bond": 2,
+      "right_bond": 2,
+      "channel_count": 4,
+      "safe_phase_limit": 0.47627329192546575,
+      "minimum_interval_gap_pixels": 194.44444444444343,
+      "leftmost_column": 10238.425925925925,
+      "rightmost_column": 12895.833333333334
+    },
+    {
+      "left_bond": 2,
+      "right_bond": 4,
+      "channel_count": 8,
+      "safe_phase_limit": 0.47627329192546575,
+      "minimum_interval_gap_pixels": 116.66666666666606,
+      "leftmost_column": 9143.055555555555,
+      "rightmost_column": 12895.833333333334
+    },
+    {
+      "left_bond": 2,
+      "right_bond": 8,
+      "channel_count": 16,
+      "safe_phase_limit": 0.47627329192546575,
+      "minimum_interval_gap_pixels": 81.01851851851825,
+      "leftmost_column": 9143.055555555555,
+      "rightmost_column": 13495.370370370372
+    },
+    {
+      "left_bond": 4,
+      "right_bond": 1,
+      "channel_count": 4,
+      "safe_phase_limit": 0.47627329192546575,
+      "minimum_interval_gap_pixels": 32.40740740740512,
+      "leftmost_column": 10238.425925925925,
+      "rightmost_column": 10497.685185185186
+    },
+    {
+      "left_bond": 4,
+      "right_bond": 2,
+      "channel_count": 8,
+      "safe_phase_limit": 0.47627329192546575,
+      "minimum_interval_gap_pixels": 32.40740740740512,
+      "leftmost_column": 10238.425925925925,
+      "rightmost_column": 12895.833333333334
+    },
+    {
+      "left_bond": 4,
+      "right_bond": 4,
+      "channel_count": 16,
+      "safe_phase_limit": 0.47627329192546575,
+      "minimum_interval_gap_pixels": 19.444444444443434,
+      "leftmost_column": 9143.055555555555,
+      "rightmost_column": 12895.833333333334
+    },
+    {
+      "left_bond": 4,
+      "right_bond": 8,
+      "channel_count": 32,
+      "safe_phase_limit": 0.47627329192546575,
+      "minimum_interval_gap_pixels": 19.444444444443434,
+      "leftmost_column": 9143.055555555555,
+      "rightmost_column": 13495.370370370372
+    },
+    {
+      "left_bond": 8,
+      "right_bond": 1,
+      "channel_count": 8,
+      "safe_phase_limit": 0.47030922565806277,
+      "minimum_interval_gap_pixels": 5.4012345678984275,
+      "leftmost_column": 10238.425925925925,
+      "rightmost_column": 10535.493827160495
+    },
+    {
+      "left_bond": 8,
+      "right_bond": 2,
+      "channel_count": 16,
+      "safe_phase_limit": 0.47030922565806277,
+      "minimum_interval_gap_pixels": 5.4012345678984275,
+      "leftmost_column": 10238.425925925925,
+      "rightmost_column": 12963.888888888889
+    },
+    {
+      "left_bond": 8,
+      "right_bond": 4,
+      "channel_count": 32,
+      "safe_phase_limit": 0.47030922565806277,
+      "minimum_interval_gap_pixels": 3.2407407407390565,
+      "leftmost_column": 9143.055555555555,
+      "rightmost_column": 12963.888888888889
+    },
+    {
+      "left_bond": 8,
+      "right_bond": 8,
+      "channel_count": 64,
+      "safe_phase_limit": 0.47030922565806277,
+      "minimum_interval_gap_pixels": 3.2407407407390565,
+      "leftmost_column": 9143.055555555555,
+      "rightmost_column": 13570.987654320988
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "bond_dimensions": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "wavelength_layouts_nm": {
+    "1": [
+      510.0
+    ],
+    "2": [
+      510.0,
+      552.0
+    ],
+    "4": [
+      510.0,
+      522.0,
+      540.0,
+      552.0
+    ],
+    "8": [
+      510.0,
+      517.0,
+      524.0,
+      531.0,
+      538.0,
+      545.0,
+      552.0,
+      559.0
+    ]
+  },
+  "phase_layouts": {
+    "1": [
+      0.2
+    ],
+    "2": [
+      0.2,
+      0.36
+    ],
+    "4": [
+      0.12,
+      0.2,
+      0.28,
+      0.36
+    ],
+    "8": [
+      0.12,
+      0.16,
+      0.2,
+      0.24,
+      0.28,
+      0.32,
+      0.36,
+      0.4
+    ]
+  },
+  "detector_margin_pixels": 400,
+  "wavelength_bin_width_nm": 6.0,
+  "readout_reducer": "max",
+  "z_m": 0.35,
+  "pixel_size_m": 3.6e-06,
+  "grid_size": 2500,
+  "aperture_rate": 6,
+  "grid_size_full": 15000,
+  "gate": "Hadamard",
+  "samples_per_bond": 20,
+  "base_random_seed": 20260803,
+  "raw_optical_fields_saved": false,
+  "layout_diagnostics": [
+    {
+      "chi": 1,
+      "safe_phase_limit": 0.499999,
+      "minimum_interval_gap_pixels": null,
+      "leftmost_column": 10238.425925925925,
+      "rightmost_column": 10270.833333333334,
+      "channel_count": 1
+    },
+    {
+      "chi": 2,
+      "safe_phase_limit": 0.47627329192546575,
+      "minimum_interval_gap_pixels": 194.44444444444343,
+      "leftmost_column": 10238.425925925925,
+      "rightmost_column": 12895.833333333334,
+      "channel_count": 4
+    },
+    {
+      "chi": 4,
+      "safe_phase_limit": 0.47627329192546575,
+      "minimum_interval_gap_pixels": 19.444444444443434,
+      "leftmost_column": 9143.055555555555,
+      "rightmost_column": 12895.833333333334,
+      "channel_count": 16
+    },
+    {
+      "chi": 8,
+      "safe_phase_limit": 0.47030922565806277,
+      "minimum_interval_gap_pixels": 3.2407407407390565,
+      "leftmost_column": 9143.055555555555,
+      "rightmost_column": 13570.987654320988,
+      "channel_count": 64
+    }
+  ],
+  "metric_note": "relative_l2_error and mae use one post-hoc global least-squares scalar; this scalar is not fed into POTMM"
+}
